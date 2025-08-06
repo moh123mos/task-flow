@@ -2,7 +2,7 @@
 
 TaskFlow is a modern and interactive task management application designed to help you organize your tasks efficiently. With features like drag-and-drop, priority management, and theme toggling, TaskFlow makes task management fun and visually appealing.
 
-![TaskFlow Overview](overview.png)
+[![TaskFlow Overview](overview.png)](http://muhamed-mustafa.me/task-flow/)
 
 ## Features
 
@@ -48,18 +48,21 @@ TaskFlow is a modern and interactive task management application designed to hel
 8. **Clear Completed Tasks**:
    - Click the 🗑️ Clear Completed button to remove all completed tasks.
 
+**🎯 Usage Tips**
+   - Use Ctrl+Enter as a shortcut to quickly add tasks
+   - Drag and drop tasks to reorder them
 ## Installation
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/moh123mos/task-flow
    ```
 
 2. Open `index.html` in your browser to start using TaskFlow.
 
 ## Screenshot
 
-![TaskFlow Screenshot](overview.png)
+[![TaskFlow Screenshot](overview.png)](http://muhamed-mustafa.me/task-flow/)
 
 ## License
 
